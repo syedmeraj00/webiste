@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#7ed957" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#1a4d3a" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#g2)" />
+
+  <!-- Layered polygons to simulate a prism/low-poly backdrop -->
+  <g opacity="0.20">
+    <polygon points="0,0 400,0 200,200" fill="#e6f8e6" />
+    <polygon points="1200,0 800,0 1000,220" fill="#dff5df" />
+    <polygon points="0,800 350,800 150,600" fill="#d6f2d6" />
+    <polygon points="1200,800 850,800 1050,600" fill="#cdefcf" />
+  </g>
+
+  <g opacity="0.12">
+    <polygon points="150,50 600,20 400,240" fill="#bff0b9"/>
+    <polygon points="900,80 1100,40 980,260" fill="#aeeea8"/>
+    <polygon points="300,500 600,420 450,680" fill="#c3f2be"/>
+    <polygon points="750,520 980,440 840,720" fill="#a6e99e"/>
+  </g>
+
+  <!-- Subtle highlight gradient overlay -->
+  <rect width="1200" height="800" fill="url(#g1)" opacity="0.04" />
+
+</svg>
