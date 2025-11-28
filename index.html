@@ -3,12 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-S-Genius Tech Solutions - ESG Compliance Made Simple</title>
+    <meta name="description" content="E-S-Genius: Global ESG Intelligence Platform. Comply with GRI, SASB, TCFD, EU Taxonomy, CSRD, and 50+ international frameworks. AI-powered ESG analytics, real-time monitoring, and automated reporting for enterprises worldwide.">
+    <meta name="keywords" content="ESG compliance, GRI standards, SASB framework, TCFD reporting, EU Taxonomy, CSRD compliance, sustainability reporting, carbon footprint, ESG analytics, international standards, global compliance, ESG intelligence">
+    <meta name="author" content="E-S-Genius Tech Solutions">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1a4d3a">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.esgenius.in/">
+    <meta property="og:title" content="E-S-Genius - ESG Compliance Made Simple">
+    <meta property="og:description" content="Leading ESG compliance platform for Indian enterprises. Streamline sustainability reporting with AI-powered analytics.">
+    <meta property="og:image" content="assets/logo1.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.esgenius.in/">
+    <meta property="twitter:title" content="E-S-Genius - ESG Compliance Made Simple">
+    <meta property="twitter:description" content="Leading ESG compliance platform for Indian enterprises.">
+    <meta property="twitter:image" content="assets/logo1.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/logo1.png">
+    <link rel="apple-touch-icon" href="assets/logo1.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Splide.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    
+    <!-- Advanced 3D Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="style.css" as="style">
+    <link rel="preload" href="assets/logo1.png" as="image">
+    
+    <title>E-S-Genius - Global ESG Intelligence Platform | International Standards Compliance</title>
     <link rel="stylesheet" href="style.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "E-S-Genius",
+        "description": "ESG compliance and sustainability management platform",
+        "url": "https://www.esgenius.in",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "offers": {
+            "@type": "Offer",
+            "price": "9999",
+            "priceCurrency": "INR"
+        }
+    }
+    </script>
 </head>
-<body style="background: linear-gradient(180deg, #e6fbef 0%, #8ff3b5 60%, #5be08f 100%);">
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
     <!-- Fixed Header -->
-    <header class="header" id="header">
+    <header class="header" id="header" role="banner">
         <div class="container">
             <div class="logo">
                 <div class="logo-icon"><img src="assets/logo1.png" alt="E-S-Genius Logo" style="width:32px;height:32px;object-fit:contain;"></div>
@@ -17,28 +81,44 @@
                     <span class="tagline">ESG Compliance Simplified</span>
                 </div>
             </div>
-            <nav class="nav">
-                <a href="#features" class="nav-link">Features</a>
-                <a href="#benefits" class="nav-link">Benefits</a>
-                <a href="#pricing" class="nav-link">Pricing</a>
-                <a href="#contact" class="nav-link">Contact</a>
+            <nav class="nav" role="navigation" aria-label="Main navigation">
+                <a href="#features" class="nav-link" aria-label="View our features">Features</a>
+                <a href="#benefits" class="nav-link" aria-label="Learn about benefits">Benefits</a>
+                <a href="#pricing" class="nav-link" aria-label="See pricing plans">Pricing</a>
+                <a href="#contact" class="nav-link" aria-label="Contact us">Contact</a>
             </nav>
-            <button class="cta-btn">Free Demo</button>
-            <!-- Add dark mode toggle button to header -->
-            <button class="dark-mode-toggle" id="darkModeBtn">🌙 Dark Mode</button>
+            <div class="header-actions">
+                <div class="language-selector">
+                    <button class="lang-btn active" data-lang="en">🇺🇸 EN</button>
+                    <button class="lang-btn" data-lang="es">🇪🇸 ES</button>
+                    <button class="lang-btn" data-lang="fr">🇫🇷 FR</button>
+                    <button class="lang-btn" data-lang="de">🇩🇪 DE</button>
+                    <button class="lang-btn" data-lang="zh">🇨🇳 中</button>
+                </div>
+                <button class="theme-toggle" id="themeToggle">🌍 Global</button>
+                <button class="cta-btn">Free Demo</button>
+            </div>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section class="hero" id="hero">
+    <main id="main-content">
+    <section class="hero" id="hero" role="main" aria-labelledby="hero-title">
         <div class="container">
             <div class="hero-content">
                 <div class="hero-text">
-                    <h1 class="hero-title">ESG Compliance Made Simple for Indian Enterprises</h1>
-                    <p class="hero-subtitle">Streamline your Environmental, Social, and Governance reporting with our comprehensive SaaS platform designed specifically for Indian regulatory requirements.</p>
+                    <h1 class="hero-title" id="hero-title" data-en="Global ESG Intelligence Platform" data-es="Plataforma Global de Inteligencia ESG" data-fr="Plateforme Mondiale d'Intelligence ESG" data-de="Globale ESG-Intelligenz-Plattform" data-zh="全球ESG智能平台">Global ESG Intelligence Platform</h1>
+                    <div class="rotating-taglines">
+                        <p class="tagline active">🌍 Comply with 50+ International ESG Standards</p>
+                        <p class="tagline">🚀 AI-Powered ESG Intelligence & Analytics</p>
+                        <p class="tagline">📊 Real-Time ESG Monitoring & Reporting</p>
+                        <p class="tagline">🎯 GRI • SASB • TCFD • EU Taxonomy • CSRD</p>
+                        <p class="tagline">⚡ Transform ESG Data Into Strategic Advantage</p>
+                    </div>
+                    <p class="hero-subtitle" data-en="The world's most comprehensive ESG intelligence platform. Comply with GRI, SASB, TCFD, EU Taxonomy, CSRD, and 50+ international frameworks. AI-powered analytics, real-time monitoring, and automated reporting for global enterprises." data-es="La plataforma de inteligencia ESG más completa del mundo. Cumpla con GRI, SASB, TCFD, Taxonomía UE, CSRD y más de 50 marcos internacionales." data-fr="La plateforme d'intelligence ESG la plus complète au monde. Conformité GRI, SASB, TCFD, Taxonomie UE, CSRD et plus de 50 cadres internationaux." data-de="Die weltweit umfassendste ESG-Intelligenz-Plattform. Compliance mit GRI, SASB, TCFD, EU-Taxonomie, CSRD und über 50 internationalen Rahmenwerken." data-zh="世界上最全面的ESG智能平台。符合GRI、SASB、TCFD、欧盟分类法、CSRD和50多个国际框架。">The world's most comprehensive ESG intelligence platform. Comply with GRI, SASB, TCFD, EU Taxonomy, CSRD, and 50+ international frameworks. AI-powered analytics, real-time monitoring, and automated reporting for global enterprises.</p>
                     <div class="hero-buttons">
-                        <button class="btn-primary">Start Free Trial</button>
-                        <button class="btn-secondary">Learn More</button>
+                        <button class="btn-primary" aria-label="Start your free trial today" data-en="Start Free Trial" data-es="Iniciar Prueba Gratuita" data-fr="Commencer l'Essai Gratuit" data-de="Kostenlose Testversion Starten" data-zh="开始免费试用">Start Free Trial</button>
+                        <button class="btn-secondary" aria-label="Learn more about our platform">Learn More</button>
                     </div>
                 </div>
                 <div class="hero-mockup">
@@ -49,20 +129,20 @@
                         </div>
                         <div class="metrics-grid">
                             <div class="metric-card">
-                                <div class="metric-value">94%</div>
-                                <div class="metric-label">Compliance Score</div>
+                                <div class="metric-value">50+</div>
+                                <div class="metric-label">ESG Frameworks</div>
                             </div>
                             <div class="metric-card">
-                                <div class="metric-value">₹2.4M</div>
-                                <div class="metric-label">Cost Savings</div>
+                                <div class="metric-value">195</div>
+                                <div class="metric-label">Countries Supported</div>
                             </div>
                             <div class="metric-card">
-                                <div class="metric-value">847</div>
-                                <div class="metric-label">Reports Generated</div>
+                                <div class="metric-value">24/7</div>
+                                <div class="metric-label">Real-Time Monitoring</div>
                             </div>
                             <div class="metric-card">
-                                <div class="metric-value">99.2%</div>
-                                <div class="metric-label">Data Accuracy</div>
+                                <div class="metric-value">AI</div>
+                                <div class="metric-label">Powered Analytics</div>
                             </div>
                         </div>
                     </div>
@@ -72,39 +152,79 @@
     </section>
 
     <!-- Features Section -->
-    <section class="features" id="features">
+    <section class="features" id="features" aria-labelledby="features-title">
         <div class="container">
-            <h2 class="section-title">Comprehensive ESG Features</h2>
+            <h2 class="section-title" id="features-title" data-en="International ESG Standards Compliance" data-es="Cumplimiento de Estándares ESG Internacionales" data-fr="Conformité aux Normes ESG Internationales" data-de="Internationale ESG-Standards-Compliance" data-zh="国际ESG标准合规">International ESG Standards Compliance</h2>
+            <div class="standards-showcase">
+                <div class="standard-badge">GRI</div>
+                <div class="standard-badge">SASB</div>
+                <div class="standard-badge">TCFD</div>
+                <div class="standard-badge">EU Taxonomy</div>
+                <div class="standard-badge">CSRD</div>
+                <div class="standard-badge">CDP</div>
+                <div class="standard-badge">UNGC</div>
+                <div class="standard-badge">SDGs</div>
+            </div>
             <div class="features-grid">
-                <div class="feature-card">
+                <div class="feature-card gri-card">
+                    <div class="feature-icon">🌍</div>
+                    <div class="standard-logo">GRI</div>
+                    <h3>GRI Standards Compliance</h3>
+                    <p>Complete Global Reporting Initiative (GRI) compliance with automated data collection, materiality assessment, and standardized reporting across all GRI Universal and Topic-specific Standards.</p>
+                    <div class="feature-metrics">
+                        <span class="metric">400+ Indicators</span>
+                        <span class="metric">Auto-Mapping</span>
+                    </div>
+                </div>
+                <div class="feature-card sasb-card">
+                    <div class="feature-icon">🏢</div>
+                    <div class="standard-logo">SASB</div>
+                    <h3>SASB Framework Integration</h3>
+                    <p>Industry-specific SASB (Sustainability Accounting Standards Board) metrics tracking with materiality-focused reporting for 77 industries and 26 sectors.</p>
+                    <div class="feature-metrics">
+                        <span class="metric">77 Industries</span>
+                        <span class="metric">Materiality Focus</span>
+                    </div>
+                </div>
+                <div class="feature-card tcfd-card">
+                    <div class="feature-icon">🌡️</div>
+                    <div class="standard-logo">TCFD</div>
+                    <h3>TCFD Climate Reporting</h3>
+                    <p>Task Force on Climate-related Financial Disclosures (TCFD) compliance with scenario analysis, climate risk assessment, and financial impact modeling.</p>
+                    <div class="feature-metrics">
+                        <span class="metric">Climate Scenarios</span>
+                        <span class="metric">Risk Modeling</span>
+                    </div>
+                </div>
+                <div class="feature-card eu-card">
+                    <div class="feature-icon">🇪🇺</div>
+                    <div class="standard-logo">EU</div>
+                    <h3>EU Taxonomy & CSRD</h3>
+                    <p>European Union Taxonomy alignment assessment and Corporate Sustainability Reporting Directive (CSRD) compliance with double materiality analysis.</p>
+                    <div class="feature-metrics">
+                        <span class="metric">6 Objectives</span>
+                        <span class="metric">Double Materiality</span>
+                    </div>
+                </div>
+                <div class="feature-card ai-card">
+                    <div class="feature-icon">🤖</div>
+                    <div class="standard-logo">AI</div>
+                    <h3>AI-Powered ESG Intelligence</h3>
+                    <p>Advanced machine learning algorithms for ESG data analysis, predictive modeling, risk assessment, and automated insights generation across all frameworks.</p>
+                    <div class="feature-metrics">
+                        <span class="metric">ML Analytics</span>
+                        <span class="metric">Predictive Insights</span>
+                    </div>
+                </div>
+                <div class="feature-card global-card">
                     <div class="feature-icon">📊</div>
-                    <h3>ESG Reporting</h3>
-                    <p>Automated ESG reporting with real-time data collection and analysis for comprehensive compliance tracking.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🌱</div>
-                    <h3>Sustainability Tracking</h3>
-                    <p>Monitor environmental impact, carbon footprint, and sustainability initiatives with detailed analytics.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🔍</div>
-                    <h3>Risk Assessment</h3>
-                    <p>Identify and mitigate ESG risks with AI-powered analysis and predictive insights.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📈</div>
-                    <h3>Performance Analytics</h3>
-                    <p>Track ESG performance metrics with customizable dashboards and detailed reporting tools.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🤝</div>
-                    <h3>Stakeholder Engagement</h3>
-                    <p>Facilitate transparent communication with stakeholders through integrated reporting and collaboration tools.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🔒</div>
-                    <h3>Secure Data Management</h3>
-                    <p>Enterprise-grade security with encrypted data storage and compliance with Indian data protection regulations.</p>
+                    <div class="standard-logo">GLOBAL</div>
+                    <h3>Multi-Framework Reporting</h3>
+                    <p>Simultaneous compliance with multiple ESG frameworks including CDP, UN Global Compact, SDGs, IIRC, and 40+ additional international standards.</p>
+                    <div class="feature-metrics">
+                        <span class="metric">50+ Frameworks</span>
+                        <span class="metric">One Platform</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -113,29 +233,49 @@
     <!-- Benefits Section -->
     <section class="benefits" id="benefits">
         <div class="container">
-            <h2 class="section-title">Why Choose E-S-Genius?</h2>
+            <h2 class="section-title" data-en="Why Choose E-S-Genius?" data-es="¿Por qué elegir E-S-Genius?" data-fr="Pourquoi choisir E-S-Genius?" data-de="Warum E-S-Genius wählen?" data-zh="为什么选择E-S-Genius？">Why Choose E-S-Genius?</h2>
             <div class="benefits-content">
                 <div class="benefits-list">
                     <div class="benefit-item">
                         <div class="check-icon">✓</div>
                         <div>
-                            <h4>Faster Compliance</h4>
-                            <p>Reduce compliance time by 70% with automated workflows and pre-built templates.</p>
+                            <h4 data-en="Faster Compliance" data-es="Cumplimiento Más Rápido" data-fr="Conformité Plus Rapide" data-de="Schnellere Compliance" data-zh="更快的合规">Faster Compliance</h4>
+                            <p data-en="Reduce compliance time by 70% with automated workflows and pre-built templates." data-es="Reduzca el tiempo de cumplimiento en un 70% con flujos de trabajo automatizados y plantillas predefinidas." data-fr="Réduisez le temps de conformité de 70% avec des flux de travail automatisés et des modèles prédéfinis." data-de="Reduzieren Sie die Compliance-Zeit um 70% mit automatisierten Workflows und vorgefertigten Vorlagen." data-zh="通过自动化工作流和预建模板将合规时间减少70%。">Reduce compliance time by 70% with automated workflows and pre-built templates.</p>
                         </div>
                     </div>
                     <div class="benefit-item">
                         <div class="check-icon">✓</div>
                         <div>
-                            <h4>SEBI-Ready Reports</h4>
-                            <p>Generate reports that meet SEBI BRSR requirements with one-click exports.</p>
+                            <h4 data-en="Global Standards Compliance" data-es="Cumplimiento de Estándares Globales" data-fr="Conformité aux Normes Mondiales" data-de="Globale Standards-Compliance" data-zh="全球标准合规">Global Standards Compliance</h4>
+                            <p data-en="Generate reports meeting GRI, SASB, TCFD, EU Taxonomy, and 50+ international frameworks." data-es="Genere informes que cumplan con GRI, SASB, TCFD, Taxonomía de la UE y más de 50 marcos internacionales." data-fr="Générez des rapports conformes aux normes GRI, SASB, TCFD, Taxonomie UE et plus de 50 cadres internationaux." data-de="Erstellen Sie Berichte, die GRI, SASB, TCFD, EU-Taxonomie und über 50 internationale Rahmenwerke erfüllen." data-zh="生成符合GRI、SASB、TCFD、欧盟分类法和50多个国际框架的报告。">Generate reports meeting GRI, SASB, TCFD, EU Taxonomy, and 50+ international frameworks.</p>
                         </div>
                     </div>
-                    <!-- Removed Multi-Language Support and Expert Support -->
                     <div class="benefit-item">
                         <div class="check-icon">✓</div>
                         <div>
-                            <h4>Cost-Effective Pricing</h4>
-                            <p>Flexible pricing plans starting at ₹50,000/year for small to medium enterprises.</p>
+                            <h4 data-en="AI-Powered Analytics" data-es="Análisis Impulsado por IA" data-fr="Analyses Alimentées par l'IA" data-de="KI-gestützte Analysen" data-zh="AI驱动的分析">AI-Powered Analytics</h4>
+                            <p data-en="Advanced machine learning algorithms provide predictive insights and risk assessment for proactive ESG management." data-es="Los algoritmos avanzados de aprendizaje automático proporcionan información predictiva y evaluación de riesgos para la gestión proactiva de ESG." data-fr="Les algorithmes d'apprentissage automatique avancés fournissent des informations prédictives et une évaluation des risques pour une gestion proactive ESG." data-de="Fortschrittliche Machine-Learning-Algorithmen bieten prädiktive Einblicke und Risikobewertung für proaktives ESG-Management." data-zh="先进的机器学习算法提供预测性洞察和风险评估，实现主动的ESG管理。">Advanced machine learning algorithms provide predictive insights and risk assessment for proactive ESG management.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="check-icon">✓</div>
+                        <div>
+                            <h4 data-en="Multi-Currency & Multi-Region" data-es="Múltiples Monedas y Regiones" data-fr="Multi-Devises et Multi-Régions" data-de="Mehrwährung & Multi-Region" data-zh="多货币和多地区">Multi-Currency & Multi-Region</h4>
+                            <p data-en="Flexible pricing in local currencies with region-specific compliance requirements and localized support." data-es="Precios flexibles en monedas locales con requisitos de cumplimiento específicos de la región y soporte localizado." data-fr="Tarification flexible dans les devises locales avec des exigences de conformité spécifiques à la région et un support localisé." data-de="Flexible Preisgestaltung in lokalen Währungen mit regionsspezifischen Compliance-Anforderungen und lokalisiertem Support." data-zh="本地货币的灵活定价，具有特定地区的合规要求和本地化支持。">Flexible pricing in local currencies with region-specific compliance requirements and localized support.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="check-icon">✓</div>
+                        <div>
+                            <h4 data-en="Real-Time Monitoring" data-es="Monitoreo en Tiempo Real" data-fr="Surveillance en Temps Réel" data-de="Echtzeit-Überwachung" data-zh="实时监控">Real-Time Monitoring</h4>
+                            <p data-en="Continuous tracking of ESG metrics with instant alerts and automated notifications for compliance deadlines." data-es="Seguimiento continuo de métricas ESG con alertas instantáneas y notificaciones automatizadas para fechas límite de cumplimiento." data-fr="Suivi continu des métriques ESG avec alertes instantanées et notifications automatisées pour les échéances de conformité." data-de="Kontinuierliche Verfolgung von ESG-Metriken mit sofortigen Warnungen und automatisierten Benachrichtigungen für Compliance-Fristen." data-zh="持续跟踪ESG指标，提供即时警报和合规截止日期的自动通知。">Continuous tracking of ESG metrics with instant alerts and automated notifications for compliance deadlines.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="check-icon">✓</div>
+                        <div>
+                            <h4 data-en="Enterprise Security" data-es="Seguridad Empresarial" data-fr="Sécurité d'Entreprise" data-de="Unternehmenssicherheit" data-zh="企业安全">Enterprise Security</h4>
+                            <p data-en="Bank-grade encryption, SOC 2 compliance, and advanced security protocols to protect your sensitive ESG data." data-es="Cifrado de grado bancario, cumplimiento SOC 2 y protocolos de seguridad avanzados para proteger sus datos ESG sensibles." data-fr="Chiffrement de niveau bancaire, conformité SOC 2 et protocoles de sécurité avancés pour protéger vos données ESG sensibles." data-de="Verschlüsselung auf Bankniveau, SOC 2-Compliance und erweiterte Sicherheitsprotokolle zum Schutz Ihrer sensiblen ESG-Daten." data-zh="银行级加密、SOC 2合规性和高级安全协议，保护您的敏感ESG数据。">Bank-grade encryption, SOC 2 compliance, and advanced security protocols to protect your sensitive ESG data.</p>
                         </div>
                     </div>
                 </div>
@@ -145,8 +285,16 @@
                         <div class="stat-label">Uptime</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-number">60%</div>
-                        <div class="stat-label">Cost Reduction</div>
+                        <div class="stat-number">70%</div>
+                        <div class="stat-label">Time Saved</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Countries</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Support</div>
                     </div>
                 </div>
             </div>
@@ -157,19 +305,15 @@
     <!-- Pricing Section -->
     <section class="pricing" id="pricing">
         <div class="container">
-            <h2 class="section-title">Pricing Plans</h2>
-            <p class="pricing-subtitle">Choose the plan that fits your business needs. All plans include full access to ESG reporting, analytics, and expert support.</p>
+            <h2 class="section-title" data-en="Choose Your Plan" data-es="Elija Su Plan" data-fr="Choisissez Votre Plan" data-de="Wählen Sie Ihren Plan" data-zh="选择您的计划">Choose Your Plan</h2>
+            <p class="pricing-subtitle" data-en="Select the plan that fits your business needs. All plans include comprehensive ESG reporting, analytics, and expert support." data-es="Seleccione el plan que se adapte a las necesidades de su negocio. Todos los planes incluyen informes ESG integrales, análisis y soporte experto." data-fr="Sélectionnez le plan qui correspond aux besoins de votre entreprise. Tous les plans incluent des rapports ESG complets, des analyses et un support expert." data-de="Wählen Sie den Plan, der zu Ihren Geschäftsanforderungen passt. Alle Pläne umfassen umfassende ESG-Berichte, Analysen und Expertenunterstützung." data-zh="选择适合您业务需求的计划。所有计划都包括全面的ESG报告、分析和专家支持。">Select the plan that fits your business needs. All plans include comprehensive ESG reporting, analytics, and expert support.</p>
             <div class="pricing-grid">
                 <div class="pricing-card">
                     <div class="pricing-header">
                         <h3>Starter</h3>
                         <p>Perfect for small businesses starting their ESG journey.</p>
                     </div>
-                    <div class="pricing-price">
-                        <span class="currency">₹</span>
-                        <span class="amount">9,999</span>
-                        <span class="period">/year</span>
-                    </div>
+
                     <ul class="pricing-features">
                         <li><span class="check">✓</span> Up to 50 employees</li>
                         <li><span class="check">✓</span> Basic ESG data collection</li>
@@ -178,7 +322,7 @@
                         <li><span class="check">✓</span> Quarterly ESG reports</li>
                         <li><span class="check">✓</span> Carbon footprint calculator</li>
                     </ul>
-                    <button class="pricing-btn">Choose Starter</button>
+                    <button class="pricing-btn">Get Started</button>
                 </div>
                 <div class="pricing-card popular">
                     <div class="popular-badge">Most Popular</div>
@@ -186,11 +330,7 @@
                         <h3>Professional</h3>
                         <p>Advanced features for growing companies.</p>
                     </div>
-                    <div class="pricing-price">
-                        <span class="currency">₹</span>
-                        <span class="amount">17,999</span>
-                        <span class="period">/year</span>
-                    </div>
+
                     <ul class="pricing-features">
                         <li><span class="check">✓</span> Up to 200 employees</li>
                         <li><span class="check">✓</span> Advanced ESG analytics</li>
@@ -201,18 +341,14 @@
                         <li><span class="check">✓</span> Stakeholder portal</li>
                         <li><span class="check">✓</span> Goal tracking & benchmarking</li>
                     </ul>
-                    <button class="pricing-btn">Choose Professional</button>
+                    <button class="pricing-btn">Get Started</button>
                 </div>
                 <div class="pricing-card">
                     <div class="pricing-header">
                         <h3>Premium</h3>
                         <p>Comprehensive ESG tools for established enterprises.</p>
                     </div>
-                    <div class="pricing-price">
-                        <span class="currency">₹</span>
-                        <span class="amount">49,999</span>
-                        <span class="period">/year</span>
-                    </div>
+
                     <ul class="pricing-features">
                         <li><span class="check">✓</span> Up to 500 employees</li>
                         <li><span class="check">✓</span> Advanced analytics + AI insights</li>
@@ -223,18 +359,14 @@
                         <li><span class="check">✓</span> API access</li>
                         <li><span class="check">✓</span> Quarterly strategy sessions</li>
                     </ul>
-                    <button class="pricing-btn">Choose Premium</button>
+                    <button class="pricing-btn">Get Started</button>
                 </div>
                 <div class="pricing-card enterprise">
                     <div class="pricing-header">
                         <h3>ESG Enterprise</h3>
                         <p>Tailored solutions for large organizations and complex ESG needs.</p>
                     </div>
-                    <div class="pricing-price">
-                        <span class="currency">₹</span>
-                        <span class="amount">89,999</span>
-                        <span class="period">/year</span>
-                    </div>
+
                     <ul class="pricing-features">
                         <li><span class="check">✓</span> Up to 5,000 employees</li>
                         <li><span class="check">✓</span> Full ESG suite & AI insights</li>
@@ -264,6 +396,7 @@
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <!-- Info Sections: Only one visible at a time -->
@@ -296,11 +429,67 @@
                 <p>Connect with your existing business tools for seamless ESG data management and reporting.</p>
             </div>
         </section>
-        <section id="about" class="info-section">
+        <section id="about" class="info-section about-enhanced">
             <button class="close-btn" title="Close">×</button>
             <div class="container">
-                <h2>About Us</h2>
-                <p>Learn more about E-S-Genius Tech Solutions and our mission to simplify ESG compliance for Indian enterprises.</p>
+                <div class="about-hero">
+                    <h2>🌿 About E-S-Genius</h2>
+                    <p class="about-tagline">Empowering Organizations to Build a Responsible, Sustainable Future</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-intro">
+                        <p>E-S-Genius is an intelligent ESG (Environmental, Social & Governance) compliance and sustainability management platform designed to help organizations measure, monitor, improve, and report their ESG performance with ease and accuracy.</p>
+                        <p>As global expectations for responsible business grow, companies of all sizes are expected to demonstrate transparency, reduce environmental impact, ensure social responsibility, and adopt ethical governance practices. E-S-Genius makes this possible through data-driven insights, automation, and globally aligned compliance frameworks.</p>
+                    </div>
+                    
+                    <div class="about-grid">
+                        <div class="about-card vision">
+                            <h3>🌍 Our Vision</h3>
+                            <p>To become the world's most trusted ESG intelligence partner and enable businesses to operate with purpose, responsibility, and positive environmental and social impact.</p>
+                        </div>
+                        
+                        <div class="about-card mission">
+                            <h3>🎯 Our Mission</h3>
+                            <p>To simplify ESG compliance and make sustainability measurable, actionable, and achievable for every organization—through technology, automation, and real-time insights.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="what-we-do">
+                        <h3>💡 What We Do</h3>
+                        <div class="features-list">
+                            <div class="feature-item">✔ Track ESG metrics across departments and facilities</div>
+                            <div class="feature-item">✔ Generate audit-ready sustainability reports</div>
+                            <div class="feature-item">✔ Comply with global ESG & CSR standards</div>
+                            <div class="feature-item">✔ Reduce human errors with IoT-based data capture</div>
+                            <div class="feature-item">✔ Forecast ESG risks using AI-driven analytics</div>
+                            <div class="feature-item">✔ Improve brand credibility with transparent disclosures</div>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-table">
+                        <h3>🛠 Our Technology</h3>
+                        <table>
+                            <tr><td><strong>AI & Data Analytics</strong></td><td>ESG performance scoring, risk prediction, data intelligence</td></tr>
+                            <tr><td><strong>IoT Sensors Integration</strong></td><td>Real-time energy, emissions, water & waste tracking</td></tr>
+                            <tr><td><strong>Blockchain (Optional)</strong></td><td>Immutable ESG & Carbon reporting verification</td></tr>
+                            <tr><td><strong>Automation & Workflows</strong></td><td>Policy adherence, reminders, reporting & documentation</td></tr>
+                            <tr><td><strong>Cloud Security</strong></td><td>Enterprise-grade data protection & compliance</td></tr>
+                        </table>
+                    </div>
+                    
+                    <div class="leadership-quote">
+                        <blockquote>
+                            "We started E-S-Genius with a simple belief: sustainability should be measurable, transparent, and accessible for every business. Our goal is to empower organizations to create real impact—backed by data, innovation, and integrity."
+                        </blockquote>
+                    </div>
+                    
+                    <div class="contact-info">
+                        <h3>📩 Contact Us</h3>
+                        <p>📧 Email: <a href="mailto:salman.khan@esgenius.in">salman.khan@esgenius.in</a></p>
+                        <p>🌐 Website: <a href="#">www.esgenius.in</a></p>
+                    </div>
+                </div>
             </div>
         </section>
         <section id="careers" class="info-section">
@@ -346,49 +535,91 @@
             </div>
         </section>
     </div>
-    <footer class="footer" id="contact">
+    <footer class="footer" id="contact" role="contentinfo">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-column">
+                <div class="footer-brand">
                     <div class="footer-logo">
-                        <div class="logo-icon"><img src="assets/logo1.png" alt="E-S-Genius Logo" style="width:28px;height:28px;object-fit:contain;"></div>
-                        <span>E-S-Genius Tech Solutions</span>
+                        <div class="logo-icon">
+                            <img src="assets/logo1.png" alt="E-S-Genius Logo" width="32" height="32" loading="lazy">
+                        </div>
+                        <span class="brand-name" data-en="E-S-Genius Tech Solutions" data-es="E-S-Genius Soluciones Tecnológicas" data-fr="E-S-Genius Solutions Technologiques" data-de="E-S-Genius Tech-Lösungen" data-zh="E-S-Genius科技解决方案">E-S-Genius Tech Solutions</span>
                     </div>
-                    <p>Leading ESG compliance platform for Indian enterprises, simplifying sustainability reporting and governance.</p>
+                    <p class="brand-description" data-en="Leading ESG compliance platform for global enterprises, simplifying sustainability reporting and governance." data-es="Plataforma líder de cumplimiento ESG para empresas globales, simplificando los informes de sostenibilidad y gobernanza." data-fr="Plateforme de conformité ESG leader pour les entreprises mondiales, simplifiant les rapports de durabilité et de gouvernance." data-de="Führende ESG-Compliance-Plattform für globale Unternehmen, die Nachhaltigkeitsberichterstattung und Governance vereinfacht." data-zh="全球企业领先的ESG合规平台，简化可持续发展报告和治理。">Leading ESG compliance platform for global enterprises, simplifying sustainability reporting and governance.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                    </div>
                 </div>
-                <div class="footer-column">
-                    <h4>Product</h4>
-                    <ul>
-                            <li><a href="#esg-reporting">ESG Reporting</a></li>
-                            <li><a href="#risk-assessment">Risk Assessment</a></li>
-                            <li><a href="#analytics">Analytics</a></li>
-                            <li><a href="#integrations">Integrations</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h4>Company</h4>
-                    <ul>
-                            <li><a href="#about">About Us</a></li>
-                            <li><a href="#careers">Careers</a></li>
-                            <li><a href="#blog">Blog</a></li>
-                            <li><a href="#press">Press</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h4>Support</h4>
-                    <ul>
-                            <li><a href="#help">Help Center</a></li>
-                            <li><a href="#contact">Contact Us</a></li>
-                            <li><a href="#privacy">Privacy Policy</a></li>
-                            <li><a href="#terms">Terms of Service</a></li>
-                    </ul>
-                </div>
+                
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Product</h4>
+                        <ul class="footer-links">
+                            <li><a href="#esg-reporting" class="footer-link">ESG Reporting</a></li>
+                            <li><a href="#risk-assessment" class="footer-link">Risk Assessment</a></li>
+                            <li><a href="#analytics" class="footer-link">Analytics</a></li>
+                            <li><a href="#integrations" class="footer-link">Integrations</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Company</h4>
+                        <ul class="footer-links">
+                            <li><a href="#about" class="footer-link">About Us</a></li>
+                            <li><a href="#careers" class="footer-link">Careers</a></li>
+                            <li><a href="#blog" class="footer-link">Blog</a></li>
+                            <li><a href="#press" class="footer-link">Press</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Support</h4>
+                        <ul class="footer-links">
+                            <li><a href="#help" class="footer-link">Help Center</a></li>
+                            <li><a href="#contact" class="footer-link">Contact Us</a></li>
+                            <li><a href="#privacy" class="footer-link">Privacy Policy</a></li>
+                            <li><a href="#terms" class="footer-link">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </nav>
             </div>
+            
             <div class="footer-bottom">
-                <p>&copy; 2024 E-S-Genius Tech Solutions. All rights reserved.</p>
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2024 E-S-Genius Tech Solutions. All rights reserved.</p>
+                    <div class="footer-legal">
+                        <a href="#privacy" class="legal-link">Privacy</a>
+                        <a href="#terms" class="legal-link">Terms</a>
+                        <a href="#cookies" class="legal-link">Cookies</a>
+                    </div>
+                </div>
             </div>
         </div>
     </footer>
+    
+    <!-- Advanced 3D Animations -->
+    <canvas id="particle-canvas" class="particle-canvas"></canvas>
+    <canvas id="globe-canvas" class="globe-canvas"></canvas>
+    <div id="cursor-follower" class="cursor-follower"></div>
+    <div id="floating-elements" class="floating-elements"></div>
+    
+    <!-- Futuristic Features -->
+    <div id="hologram-display" class="hologram-display">
+        <div class="hologram-content">
+            <div class="hologram-text">ESG Score: <span id="holoScore">94%</span></div>
+            <div class="hologram-particles"></div>
+        </div>
+    </div>
+
     <!-- AI Assistant Widget -->
     <div id="ai-assistant-widget">
         <div class="ai-avatar" id="aiAvatar">
@@ -413,13 +644,639 @@
                 </div>
             </div>
             <div class="ai-chat-input">
-                <input type="text" id="aiInput" placeholder="Type your question..." />
-                <button id="aiSend">Send</button>
+                <label for="aiInput" class="sr-only">Type your question</label>
+                <input type="text" id="aiInput" placeholder="Type your question..." aria-label="Type your ESG question" maxlength="500" required />
+                <button id="aiSend" aria-label="Send message">Send</button>
             </div>
         </div>
     </div>
 
     <script>
+        // Holographic Display Animation
+        function updateHologram() {
+            const score = Math.floor(Math.random() * 10) + 90;
+            document.getElementById('holoScore').textContent = score + '%';
+            
+            const particles = document.querySelector('.hologram-particles');
+            particles.innerHTML = '';
+            for (let i = 0; i < 20; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 2 + 's';
+                particles.appendChild(particle);
+            }
+        }
+        
+        setInterval(updateHologram, 3000);
+        
+        // Gesture Control
+        let gestureStartX = 0;
+        document.addEventListener('mousedown', (e) => {
+            gestureStartX = e.clientX;
+        });
+        
+        document.addEventListener('mouseup', (e) => {
+            const distance = e.clientX - gestureStartX;
+            if (Math.abs(distance) > 200) {
+                const sections = ['hero', 'features', 'benefits', 'pricing'];
+                const current = sections.find(s => isInViewport(document.getElementById(s)));
+                const nextIndex = distance > 0 ? (sections.indexOf(current) + 1) % sections.length : (sections.indexOf(current) - 1 + sections.length) % sections.length;
+                document.getElementById(sections[nextIndex]).scrollIntoView({behavior: 'smooth'});
+            }
+        });
+        
+        function isInViewport(element) {
+            const rect = element.getBoundingClientRect();
+            return rect.top >= 0 && rect.top <= window.innerHeight / 2;
+        }
+        
+        // Smart Auto-scroll (Press 'A' to toggle)
+        let autoScrollEnabled = false;
+        let autoScrollInterval;
+        let currentSection = 0;
+        const sections = ['hero', 'features', 'benefits', 'pricing'];
+        
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'a' || e.key === 'A') {
+                autoScrollEnabled = !autoScrollEnabled;
+                if (autoScrollEnabled) {
+                    autoScrollInterval = setInterval(() => {
+                        currentSection = (currentSection + 1) % sections.length;
+                        document.getElementById(sections[currentSection]).scrollIntoView({behavior: 'smooth'});
+                    }, 5000);
+                    showNotification('Auto-scroll enabled (Press A to disable)');
+                } else {
+                    clearInterval(autoScrollInterval);
+                    showNotification('Auto-scroll disabled');
+                }
+            }
+        });
+        
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            setTimeout(() => notification.remove(), 3000);
+        }
+        
+        // Rotating Taglines
+        const taglines = document.querySelectorAll('.tagline');
+        let currentTagline = 0;
+        
+        function rotateTaglines() {
+            taglines[currentTagline].classList.remove('active');
+            currentTagline = (currentTagline + 1) % taglines.length;
+            taglines[currentTagline].classList.add('active');
+        }
+        
+        setInterval(rotateTaglines, 3000);
+        
+        // Advanced GSAP Animations
+        gsap.registerPlugin(ScrollTrigger, TextPlugin);
+        
+        // Enhanced 3D Particle System
+        class ParticleSystem {
+            constructor() {
+                this.canvas = document.getElementById('particle-canvas');
+                this.ctx = this.canvas.getContext('2d');
+                this.particles = [];
+                this.connections = [];
+                this.resize();
+                this.createParticles();
+                this.animate();
+                window.addEventListener('resize', () => this.resize());
+            }
+            
+            resize() {
+                this.canvas.width = window.innerWidth;
+                this.canvas.height = window.innerHeight;
+            }
+            
+            createParticles() {
+                const colors = ['#48BB78', '#667EEA', '#9F7AEA', '#F6AD55'];
+                for (let i = 0; i < 80; i++) {
+                    this.particles.push({
+                        x: Math.random() * this.canvas.width,
+                        y: Math.random() * this.canvas.height,
+                        z: Math.random() * 100,
+                        vx: (Math.random() - 0.5) * 0.8,
+                        vy: (Math.random() - 0.5) * 0.8,
+                        vz: (Math.random() - 0.5) * 0.3,
+                        size: Math.random() * 3 + 1,
+                        opacity: Math.random() * 0.6 + 0.2,
+                        color: colors[Math.floor(Math.random() * colors.length)],
+                        pulse: Math.random() * Math.PI * 2
+                    });
+                }
+            }
+            
+            animate() {
+                this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+                
+                // Update and draw particles
+                this.particles.forEach((particle, i) => {
+                    particle.x += particle.vx;
+                    particle.y += particle.vy;
+                    particle.z += particle.vz;
+                    particle.pulse += 0.02;
+                    
+                    // Boundary checks with 3D wrapping
+                    if (particle.x < 0) particle.x = this.canvas.width;
+                    if (particle.x > this.canvas.width) particle.x = 0;
+                    if (particle.y < 0) particle.y = this.canvas.height;
+                    if (particle.y > this.canvas.height) particle.y = 0;
+                    if (particle.z < 0) particle.z = 100;
+                    if (particle.z > 100) particle.z = 0;
+                    
+                    // 3D perspective calculation
+                    const scale = 100 / (100 + particle.z);
+                    const x2d = particle.x * scale;
+                    const y2d = particle.y * scale;
+                    const size2d = particle.size * scale;
+                    const opacity = particle.opacity * scale * (1 + Math.sin(particle.pulse) * 0.3);
+                    
+                    // Draw particle with glow effect
+                    this.ctx.save();
+                    this.ctx.globalAlpha = opacity;
+                    this.ctx.shadowBlur = 10;
+                    this.ctx.shadowColor = particle.color;
+                    this.ctx.beginPath();
+                    this.ctx.arc(x2d, y2d, size2d, 0, Math.PI * 2);
+                    this.ctx.fillStyle = particle.color;
+                    this.ctx.fill();
+                    this.ctx.restore();
+                    
+                    // Draw connections between nearby particles
+                    for (let j = i + 1; j < this.particles.length; j++) {
+                        const other = this.particles[j];
+                        const dx = particle.x - other.x;
+                        const dy = particle.y - other.y;
+                        const dz = particle.z - other.z;
+                        const distance = Math.sqrt(dx*dx + dy*dy + dz*dz);
+                        
+                        if (distance < 100) {
+                            const otherScale = 100 / (100 + other.z);
+                            const otherX2d = other.x * otherScale;
+                            const otherY2d = other.y * otherScale;
+                            
+                            this.ctx.save();
+                            this.ctx.globalAlpha = (1 - distance/100) * 0.2;
+                            this.ctx.strokeStyle = '#48BB78';
+                            this.ctx.lineWidth = 0.5;
+                            this.ctx.beginPath();
+                            this.ctx.moveTo(x2d, y2d);
+                            this.ctx.lineTo(otherX2d, otherY2d);
+                            this.ctx.stroke();
+                            this.ctx.restore();
+                        }
+                    }
+                });
+                
+                requestAnimationFrame(() => this.animate());
+            }
+        }
+        
+        // Advanced 3D Globe using Three.js
+        class Globe3D {
+            constructor() {
+                this.canvas = document.getElementById('globe-canvas');
+                if (!this.canvas || !window.THREE) return;
+                
+                this.scene = new THREE.Scene();
+                this.camera = new THREE.PerspectiveCamera(75, 400/400, 0.1, 1000);
+                this.renderer = new THREE.WebGLRenderer({ canvas: this.canvas, alpha: true });
+                this.renderer.setSize(400, 400);
+                
+                // Create globe
+                const geometry = new THREE.SphereGeometry(1, 32, 32);
+                const material = new THREE.MeshBasicMaterial({ 
+                    color: 0x48BB78,
+                    wireframe: true,
+                    transparent: true,
+                    opacity: 0.3
+                });
+                this.globe = new THREE.Mesh(geometry, material);
+                this.scene.add(this.globe);
+                
+                // Add points for countries
+                this.addCountryPoints();
+                
+                this.camera.position.z = 3;
+                this.animate();
+            }
+            
+            addCountryPoints() {
+                const pointsGeometry = new THREE.BufferGeometry();
+                const pointsMaterial = new THREE.PointsMaterial({ 
+                    color: 0x667EEA, 
+                    size: 0.05,
+                    transparent: true,
+                    opacity: 0.8
+                });
+                
+                const positions = [];
+                for (let i = 0; i < 100; i++) {
+                    const phi = Math.acos(-1 + (2 * i) / 100);
+                    const theta = Math.sqrt(100 * Math.PI) * phi;
+                    
+                    const x = Math.cos(theta) * Math.sin(phi);
+                    const y = Math.cos(phi);
+                    const z = Math.sin(theta) * Math.sin(phi);
+                    
+                    positions.push(x, y, z);
+                }
+                
+                pointsGeometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+                const points = new THREE.Points(pointsGeometry, pointsMaterial);
+                this.scene.add(points);
+            }
+            
+            animate() {
+                requestAnimationFrame(() => this.animate());
+                
+                this.globe.rotation.y += 0.005;
+                this.globe.rotation.x += 0.002;
+                
+                this.renderer.render(this.scene, this.camera);
+            }
+        }
+        
+        // Floating Elements System
+        class FloatingElements {
+            constructor() {
+                this.container = document.getElementById('floating-elements');
+                this.elements = [];
+                this.createElements();
+            }
+            
+            createElements() {
+                for (let i = 0; i < 8; i++) {
+                    const element = document.createElement('div');
+                    element.className = 'floating-element';
+                    element.style.left = Math.random() * 100 + '%';
+                    element.style.top = Math.random() * 100 + '%';
+                    element.style.animationDelay = Math.random() * 15 + 's';
+                    this.container.appendChild(element);
+                    this.elements.push(element);
+                }
+            }
+        }
+        
+        // ESG Standards Interactive Showcase
+        function initESGStandards() {
+            const badges = document.querySelectorAll('.standard-badge');
+            const standardsInfo = {
+                'GRI': 'Global Reporting Initiative - 400+ sustainability indicators',
+                'SASB': 'Sustainability Accounting Standards Board - Industry-specific metrics',
+                'TCFD': 'Task Force on Climate-related Financial Disclosures',
+                'EU Taxonomy': 'European Union sustainable finance classification',
+                'CSRD': 'Corporate Sustainability Reporting Directive',
+                'CDP': 'Carbon Disclosure Project - Environmental reporting',
+                'UNGC': 'UN Global Compact - Corporate sustainability principles',
+                'SDGs': 'Sustainable Development Goals - 17 global goals'
+            };
+            
+            badges.forEach(badge => {
+                badge.addEventListener('mouseenter', () => {
+                    const info = standardsInfo[badge.textContent];
+                    if (info) {
+                        showStandardTooltip(badge, info);
+                    }
+                });
+                
+                badge.addEventListener('mouseleave', () => {
+                    hideStandardTooltip();
+                });
+            });
+        }
+        
+        function showStandardTooltip(element, text) {
+            const tooltip = document.createElement('div');
+            tooltip.className = 'standard-tooltip';
+            tooltip.textContent = text;
+            tooltip.style.cssText = `
+                position: absolute;
+                background: var(--color-gray-800);
+                color: white;
+                padding: 0.5rem 1rem;
+                border-radius: 8px;
+                font-size: 0.8rem;
+                z-index: 10000;
+                pointer-events: none;
+                opacity: 0;
+                transition: opacity 0.3s ease;
+                max-width: 200px;
+                text-align: center;
+            `;
+            
+            document.body.appendChild(tooltip);
+            
+            const rect = element.getBoundingClientRect();
+            tooltip.style.left = rect.left + rect.width/2 - tooltip.offsetWidth/2 + 'px';
+            tooltip.style.top = rect.bottom + 10 + 'px';
+            
+            setTimeout(() => tooltip.style.opacity = '1', 10);
+            
+            element._tooltip = tooltip;
+        }
+        
+        function hideStandardTooltip() {
+            const tooltips = document.querySelectorAll('.standard-tooltip');
+            tooltips.forEach(tooltip => {
+                tooltip.style.opacity = '0';
+                setTimeout(() => tooltip.remove(), 300);
+            });
+        }
+        
+        // Custom Cursor Follower with 3D Effects
+        const cursorFollower = document.getElementById('cursor-follower');
+        let mouseX = 0, mouseY = 0;
+        let followerX = 0, followerY = 0;
+        
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            
+            // Add ripple effect on mouse move
+            if (Math.random() < 0.1) {
+                createRipple(e.clientX, e.clientY);
+            }
+        });
+        
+        function createRipple(x, y) {
+            const ripple = document.createElement('div');
+            ripple.style.cssText = `
+                position: fixed;
+                left: ${x}px;
+                top: ${y}px;
+                width: 20px;
+                height: 20px;
+                border: 2px solid var(--color-accent);
+                border-radius: 50%;
+                transform: translate(-50%, -50%);
+                pointer-events: none;
+                z-index: 9998;
+                animation: rippleExpand 1s ease-out forwards;
+            `;
+            
+            document.body.appendChild(ripple);
+            setTimeout(() => ripple.remove(), 1000);
+        }
+        
+        // Add ripple animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes rippleExpand {
+                0% {
+                    transform: translate(-50%, -50%) scale(0);
+                    opacity: 1;
+                }
+                100% {
+                    transform: translate(-50%, -50%) scale(3);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        function animateCursor() {
+            followerX += (mouseX - followerX) * 0.1;
+            followerY += (mouseY - followerY) * 0.1;
+            
+            cursorFollower.style.left = followerX + 'px';
+            cursorFollower.style.top = followerY + 'px';
+            
+            requestAnimationFrame(animateCursor);
+        }
+        
+        // International Theme System
+        class InternationalTheme {
+            constructor() {
+                this.currentLang = 'en';
+                this.translations = {
+                    en: { currency: '$', region: 'Global' },
+                    es: { currency: '€', region: 'Europa' },
+                    fr: { currency: '€', region: 'Monde' },
+                    de: { currency: '€', region: 'Weltweit' },
+                    zh: { currency: '¥', region: '全球' }
+                };
+                this.initLanguageSelector();
+                this.initThemeToggle();
+            }
+            
+            initLanguageSelector() {
+                document.querySelectorAll('.lang-btn').forEach(btn => {
+                    btn.addEventListener('click', (e) => {
+                        const lang = e.target.dataset.lang;
+                        this.switchLanguage(lang);
+                    });
+                });
+            }
+            
+            switchLanguage(lang) {
+                this.currentLang = lang;
+                
+                // Update active language button
+                document.querySelectorAll('.lang-btn').forEach(btn => {
+                    btn.classList.toggle('active', btn.dataset.lang === lang);
+                });
+                
+                // Update all text content with translation attributes
+                document.querySelectorAll('[data-' + lang + ']').forEach(el => {
+                    if (el.dataset[lang]) {
+                        el.textContent = el.dataset[lang];
+                    }
+                });
+                
+                // Update currency symbols
+                const currency = this.translations[lang].currency;
+                document.querySelectorAll('.metric-value').forEach(el => {
+                    if (el.textContent.includes('$')) {
+                        el.textContent = el.textContent.replace('$', currency);
+                    }
+                });
+                
+                // Update font family for CJK languages
+                if (lang === 'zh') {
+                    document.body.style.fontFamily = 'var(--font-cjk)';
+                } else {
+                    document.body.style.fontFamily = 'var(--font-latin)';
+                }
+                
+                // Show notification
+                this.showLanguageNotification(lang);
+            }
+            
+            showLanguageNotification(lang) {
+                const langNames = {
+                    en: 'English',
+                    es: 'Español', 
+                    fr: 'Français',
+                    de: 'Deutsch',
+                    zh: '中文'
+                };
+                
+                showNotification(`Language: ${langNames[lang]}`);
+            }
+            
+            initThemeToggle() {
+                const themeToggle = document.getElementById('themeToggle');
+                let currentTheme = 0;
+                const themes = [
+                    { name: '🌍 Global', gradient: 'linear-gradient(135deg, #1E40AF 0%, #059669 100%)' },
+                    { name: '🌎 Americas', gradient: 'linear-gradient(135deg, #DC2626 0%, #1D4ED8 100%)' },
+                    { name: '🌏 Asia', gradient: 'linear-gradient(135deg, #DC2626 0%, #F59E0B 100%)' },
+                    { name: '🌍 Europe', gradient: 'linear-gradient(135deg, #1D4ED8 0%, #F59E0B 100%)' }
+                ];
+                
+                themeToggle.addEventListener('click', () => {
+                    currentTheme = (currentTheme + 1) % themes.length;
+                    const theme = themes[currentTheme];
+                    
+                    themeToggle.textContent = theme.name;
+                    document.querySelector('.hero').style.background = theme.gradient;
+                    
+                    // Animate theme change
+                    gsap.from('.hero', {
+                        duration: 1,
+                        scale: 1.05,
+                        ease: 'power2.out'
+                    });
+                });
+            }
+        }
+        
+        // Splide.js Carousel Initialization
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize International Theme
+            new InternationalTheme();
+            
+            // Initialize Advanced 3D Systems
+            new ParticleSystem();
+            new Globe3D();
+            new FloatingElements();
+            animateCursor();
+            
+            // Initialize ESG Standards Showcase
+            initESGStandards();
+            
+            // GSAP Timeline for Hero Section
+            const heroTl = gsap.timeline();
+            heroTl.from('.hero-title', { duration: 1.2, y: 100, opacity: 0, ease: 'power3.out' })
+                  .from('.rotating-taglines', { duration: 0.8, y: 50, opacity: 0, ease: 'power2.out' }, '-=0.6')
+                  .from('.hero-subtitle', { duration: 0.8, y: 30, opacity: 0, ease: 'power2.out' }, '-=0.4')
+                  .from('.hero-buttons', { duration: 0.6, y: 20, opacity: 0, ease: 'power2.out' }, '-=0.2');
+            
+            // Scroll-triggered animations
+            gsap.utils.toArray('.feature-card').forEach((card, i) => {
+                gsap.from(card, {
+                    scrollTrigger: {
+                        trigger: card,
+                        start: 'top 80%',
+                        end: 'bottom 20%',
+                        toggleActions: 'play none none reverse'
+                    },
+                    duration: 0.8,
+                    y: 60,
+                    opacity: 0,
+                    rotation: 5,
+                    delay: i * 0.1,
+                    ease: 'power3.out'
+                });
+            });
+            
+            // Pricing cards animation
+            gsap.utils.toArray('.pricing-card').forEach((card, i) => {
+                gsap.from(card, {
+                    scrollTrigger: {
+                        trigger: card,
+                        start: 'top 85%'
+                    },
+                    duration: 1,
+                    y: 80,
+                    opacity: 0,
+                    scale: 0.9,
+                    delay: i * 0.15,
+                    ease: 'back.out(1.7)'
+                });
+            });
+            
+            // Magnetic effect for buttons
+            document.querySelectorAll('.btn-primary, .btn-secondary, .pricing-btn').forEach(btn => {
+                btn.addEventListener('mouseenter', () => {
+                    gsap.to(btn, { duration: 0.3, scale: 1.05, ease: 'power2.out' });
+                });
+                btn.addEventListener('mouseleave', () => {
+                    gsap.to(btn, { duration: 0.3, scale: 1, ease: 'power2.out' });
+                });
+            });
+            
+            // Text reveal animation
+            gsap.utils.toArray('.section-title').forEach(title => {
+                gsap.from(title, {
+                    scrollTrigger: {
+                        trigger: title,
+                        start: 'top 80%'
+                    },
+                    duration: 1.2,
+                    y: 50,
+                    opacity: 0,
+                    ease: 'power3.out'
+                });
+            });
+            // Load Splide.js
+            const script = document.createElement('script');
+            script.src = 'https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js';
+            script.onload = function() {
+                // Features Carousel
+                new Splide('.features-grid', {
+                    type: 'loop',
+                    perPage: 3,
+                    perMove: 1,
+                    gap: '2rem',
+                    autoplay: true,
+                    interval: 4000,
+                    pauseOnHover: true,
+                    breakpoints: {
+                        1024: { perPage: 2 },
+                        768: { perPage: 1 }
+                    },
+                    arrows: true,
+                    pagination: true
+                }).mount();
+            };
+            document.head.appendChild(script);
+        });
+        
+        // Advanced hover effects
+        document.addEventListener('DOMContentLoaded', function() {
+            // Parallax effect for hero section
+            gsap.to('.hero', {
+                scrollTrigger: {
+                    trigger: '.hero',
+                    start: 'top top',
+                    end: 'bottom top',
+                    scrub: 1
+                },
+                y: -100,
+                ease: 'none'
+            });
+            
+            // Morphing background
+            gsap.to('body', {
+                scrollTrigger: {
+                    trigger: 'body',
+                    start: 'top top',
+                    end: 'bottom bottom',
+                    scrub: 1
+                },
+                background: 'linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%)',
+                ease: 'none'
+            });
+        });
+        
         // Animated placeholder typing effect for AI input
         (function() {
             const aiInput = document.getElementById('aiInput');
@@ -710,32 +1567,123 @@
                 });
             });
         });
-        // 3D Tilt Animation for Hero Mockup and Pricing Cards
+        // Enhanced 3D Tilt Animation with ESG Metrics
         function add3DTiltEffect(selector) {
             document.querySelectorAll(selector).forEach(card => {
                 card.style.transformStyle = 'preserve-3d';
                 card.style.transition = 'transform 0.5s cubic-bezier(0.175,0.885,0.32,1.275), box-shadow 0.5s';
+                
                 card.addEventListener('mousemove', function(e) {
                     const rect = card.getBoundingClientRect();
                     const x = e.clientX - rect.left;
                     const y = e.clientY - rect.top;
                     const centerX = rect.width / 2;
                     const centerY = rect.height / 2;
-                    const rotateX = ((y - centerY) / centerY) * 10;
-                    const rotateY = ((x - centerX) / centerX) * 10;
-                    card.style.transform = `rotateX(${-rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`;
-                    card.style.boxShadow = `0 20px 40px rgba(76,175,80,0.2), 0 0 40px rgba(255,152,0,0.1)`;
+                    const rotateX = ((y - centerY) / centerY) * 15;
+                    const rotateY = ((x - centerX) / centerX) * 15;
+                    
+                    card.style.transform = `perspective(1000px) rotateX(${-rotateX}deg) rotateY(${rotateY}deg) translateZ(20px) scale(1.05)`;
+                    
+                    if (card.classList.contains('dashboard-card')) {
+                        card.style.boxShadow = `0 25px 50px rgba(72,187,120,0.3), 0 0 60px rgba(102,126,234,0.2)`;
+                        // Animate metric values on hover
+                        animateMetrics(card);
+                    } else {
+                        card.style.boxShadow = `0 20px 40px rgba(72,187,120,0.2), 0 0 40px rgba(102,126,234,0.1)`;
+                    }
                 });
+                
                 card.addEventListener('mouseleave', function() {
-                    card.style.transform = 'rotateX(0deg) rotateY(0deg) scale(1)';
+                    card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateZ(0px) scale(1)';
                     card.style.boxShadow = '';
                 });
+            });
+        }
+        
+        function animateMetrics(card) {
+            const metrics = card.querySelectorAll('.metric-value');
+            metrics.forEach((metric, index) => {
+                const originalText = metric.textContent;
+                const isNumber = !isNaN(parseInt(originalText));
+                
+                if (isNumber) {
+                    const targetValue = parseInt(originalText);
+                    let currentValue = 0;
+                    const increment = targetValue / 20;
+                    
+                    const counter = setInterval(() => {
+                        currentValue += increment;
+                        if (currentValue >= targetValue) {
+                            currentValue = targetValue;
+                            clearInterval(counter);
+                        }
+                        metric.textContent = Math.floor(currentValue) + (originalText.includes('+') ? '+' : '');
+                    }, 50);
+                }
+            });
+        }
+        
+        // ESG Data Visualization
+        function createESGVisualization() {
+            const canvas = document.createElement('canvas');
+            canvas.id = 'esg-viz';
+            canvas.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                z-index: 0;
+                opacity: 0.1;
+            `;
+            document.body.appendChild(canvas);
+            
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            
+            const esgData = [
+                { label: 'Environmental', value: 85, color: '#48BB78' },
+                { label: 'Social', value: 92, color: '#667EEA' },
+                { label: 'Governance', value: 78, color: '#9F7AEA' }
+            ];
+            
+            function drawESGChart() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                
+                const centerX = canvas.width - 200;
+                const centerY = canvas.height / 2;
+                const radius = 80;
+                let startAngle = 0;
+                
+                esgData.forEach(segment => {
+                    const sliceAngle = (segment.value / 100) * 2 * Math.PI;
+                    
+                    ctx.beginPath();
+                    ctx.arc(centerX, centerY, radius, startAngle, startAngle + sliceAngle);
+                    ctx.lineTo(centerX, centerY);
+                    ctx.fillStyle = segment.color;
+                    ctx.fill();
+                    
+                    startAngle += sliceAngle;
+                });
+            }
+            
+            drawESGChart();
+            
+            window.addEventListener('resize', () => {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+                drawESGChart();
             });
         }
 
         window.addEventListener('DOMContentLoaded', function() {
             add3DTiltEffect('.hero-mockup .dashboard-card');
             add3DTiltEffect('.pricing-card');
+            add3DTiltEffect('.feature-card');
+            createESGVisualization();
         });
         // Smooth scrolling for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {

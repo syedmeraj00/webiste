@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.esgenius.in/sitemap.xml
+
+# Disallow sensitive areas
+Disallow: /.env
+Disallow: /node_modules/
+Disallow: /package.json
+Disallow: /server.js
